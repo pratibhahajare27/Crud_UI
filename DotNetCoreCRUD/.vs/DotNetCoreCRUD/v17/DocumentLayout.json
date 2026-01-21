@@ -1,0 +1,164 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Desktop\\angular project\\crudproject\\DotNetCoreCRUD\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2B756401-4BEF-4711-9C44-210077412EA8}|DotNetCoreCRUD\\DotNetCoreCRUD.csproj|c:\\users\\hp\\desktop\\angular project\\crudproject\\dotnetcorecrud\\dotnetcorecrud\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2B756401-4BEF-4711-9C44-210077412EA8}|DotNetCoreCRUD\\DotNetCoreCRUD.csproj|solutionrelative:dotnetcorecrud\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B756401-4BEF-4711-9C44-210077412EA8}|DotNetCoreCRUD\\DotNetCoreCRUD.csproj|c:\\users\\hp\\desktop\\angular project\\crudproject\\dotnetcorecrud\\dotnetcorecrud\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2B756401-4BEF-4711-9C44-210077412EA8}|DotNetCoreCRUD\\DotNetCoreCRUD.csproj|solutionrelative:dotnetcorecrud\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B756401-4BEF-4711-9C44-210077412EA8}|DotNetCoreCRUD\\DotNetCoreCRUD.csproj|c:\\users\\hp\\desktop\\angular project\\crudproject\\dotnetcorecrud\\dotnetcorecrud\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B756401-4BEF-4711-9C44-210077412EA8}|DotNetCoreCRUD\\DotNetCoreCRUD.csproj|solutionrelative:dotnetcorecrud\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B756401-4BEF-4711-9C44-210077412EA8}|DotNetCoreCRUD\\DotNetCoreCRUD.csproj|c:\\users\\hp\\desktop\\angular project\\crudproject\\dotnetcorecrud\\dotnetcorecrud\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2B756401-4BEF-4711-9C44-210077412EA8}|DotNetCoreCRUD\\DotNetCoreCRUD.csproj|solutionrelative:dotnetcorecrud\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B756401-4BEF-4711-9C44-210077412EA8}|DotNetCoreCRUD\\DotNetCoreCRUD.csproj|c:\\users\\hp\\desktop\\angular project\\crudproject\\dotnetcorecrud\\dotnetcorecrud\\models\\cruddbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B756401-4BEF-4711-9C44-210077412EA8}|DotNetCoreCRUD\\DotNetCoreCRUD.csproj|solutionrelative:dotnetcorecrud\\models\\cruddbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B756401-4BEF-4711-9C44-210077412EA8}|DotNetCoreCRUD\\DotNetCoreCRUD.csproj|c:\\users\\hp\\desktop\\angular project\\crudproject\\dotnetcorecrud\\dotnetcorecrud\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B756401-4BEF-4711-9C44-210077412EA8}|DotNetCoreCRUD\\DotNetCoreCRUD.csproj|solutionrelative:dotnetcorecrud\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B756401-4BEF-4711-9C44-210077412EA8}|DotNetCoreCRUD\\DotNetCoreCRUD.csproj|c:\\users\\hp\\desktop\\angular project\\crudproject\\dotnetcorecrud\\dotnetcorecrud\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B756401-4BEF-4711-9C44-210077412EA8}|DotNetCoreCRUD\\DotNetCoreCRUD.csproj|solutionrelative:dotnetcorecrud\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B756401-4BEF-4711-9C44-210077412EA8}|DotNetCoreCRUD\\DotNetCoreCRUD.csproj|c:\\users\\hp\\desktop\\angular project\\crudproject\\dotnetcorecrud\\dotnetcorecrud\\models\\desgination.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B756401-4BEF-4711-9C44-210077412EA8}|DotNetCoreCRUD\\DotNetCoreCRUD.csproj|solutionrelative:dotnetcorecrud\\models\\desgination.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\angular project\\crudproject\\DotNetCoreCRUD\\DotNetCoreCRUD\\Program.cs",
+              "RelativeDocumentMoniker": "DotNetCoreCRUD\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\angular project\\crudproject\\DotNetCoreCRUD\\DotNetCoreCRUD\\Program.cs",
+              "RelativeToolTip": "DotNetCoreCRUD\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T06:36:24.715Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\angular project\\crudproject\\DotNetCoreCRUD\\DotNetCoreCRUD\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "DotNetCoreCRUD\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\angular project\\crudproject\\DotNetCoreCRUD\\DotNetCoreCRUD\\Models\\Employee.cs",
+              "RelativeToolTip": "DotNetCoreCRUD\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T06:32:06.344Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\angular project\\crudproject\\DotNetCoreCRUD\\DotNetCoreCRUD\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "DotNetCoreCRUD\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\angular project\\crudproject\\DotNetCoreCRUD\\DotNetCoreCRUD\\Properties\\launchSettings.json",
+              "RelativeToolTip": "DotNetCoreCRUD\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-01-20T09:20:16.152Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\angular project\\crudproject\\DotNetCoreCRUD\\DotNetCoreCRUD\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "DotNetCoreCRUD\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\angular project\\crudproject\\DotNetCoreCRUD\\DotNetCoreCRUD\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "DotNetCoreCRUD\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAgwEUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T09:19:42.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\angular project\\crudproject\\DotNetCoreCRUD\\DotNetCoreCRUD\\appsettings.json",
+              "RelativeDocumentMoniker": "DotNetCoreCRUD\\appsettings.json",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\angular project\\crudproject\\DotNetCoreCRUD\\DotNetCoreCRUD\\appsettings.json",
+              "RelativeToolTip": "DotNetCoreCRUD\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-01-20T09:17:11.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\angular project\\crudproject\\DotNetCoreCRUD\\DotNetCoreCRUD\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "DotNetCoreCRUD\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\angular project\\crudproject\\DotNetCoreCRUD\\DotNetCoreCRUD\\appsettings.Development.json",
+              "RelativeToolTip": "DotNetCoreCRUD\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-01-20T09:16:50.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CRUDDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\angular project\\crudproject\\DotNetCoreCRUD\\DotNetCoreCRUD\\Models\\CRUDDBContext.cs",
+              "RelativeDocumentMoniker": "DotNetCoreCRUD\\Models\\CRUDDBContext.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\angular project\\crudproject\\DotNetCoreCRUD\\DotNetCoreCRUD\\Models\\CRUDDBContext.cs",
+              "RelativeToolTip": "DotNetCoreCRUD\\Models\\CRUDDBContext.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAgwEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T09:15:59.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Desgination.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\angular project\\crudproject\\DotNetCoreCRUD\\DotNetCoreCRUD\\Models\\Desgination.cs",
+              "RelativeDocumentMoniker": "DotNetCoreCRUD\\Models\\Desgination.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\angular project\\crudproject\\DotNetCoreCRUD\\DotNetCoreCRUD\\Models\\Desgination.cs",
+              "RelativeToolTip": "DotNetCoreCRUD\\Models\\Desgination.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T09:19:34.99Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\src",
+    "\\src\\app",
+    "\\src\\app\\employee-entry",
+    "\\src\\app\\employee-list",
+    "\\src\\app\\home",
+    "\\src\\app\\Service"
+  ],
+  "SelectedNode": "\\src\\app\\employee-list\\employee-list.component.ts",
+  "PreviewInSolutionExplorer": false
+}
